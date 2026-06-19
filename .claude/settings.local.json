@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills *)",
+      "Bash(grep -rn '\\\\${{' /Users/adrianamaguea/Documentos/hifa/hifa-pagine/src --include=\"*.ts\")",
+      "Bash(npx ng *)",
+      "Skill(run)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
